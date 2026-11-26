@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9F3FF"/>
+      <stop offset="0.34" stop-color="#B7EC8A"/>
+      <stop offset="0.62" stop-color="#5CBF45"/>
+      <stop offset="1" stop-color="#2C8A34"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.42" cy="0.38" r="0.62">
+      <stop offset="0" stop-color="#FFF8C2"/>
+      <stop offset="0.62" stop-color="#FFE14D"/>
+      <stop offset="1" stop-color="#FFB300"/>
+    </radialGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C48958"/>
+      <stop offset="0.35" stop-color="#8A6141"/>
+      <stop offset="1" stop-color="#5C3A22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#lawn)"/>
+  <g fill="#ffffff" opacity="0.16">
+    <rect y="470" width="1024" height="90"/>
+    <rect y="650" width="1024" height="90"/>
+    <rect y="830" width="1024" height="90"/>
+  </g>
+  <g stroke="#FFE566" stroke-width="16" stroke-linecap="round">
+    <line x1="786" y1="78" x2="786" y2="112"/>
+    <line x1="786" y1="248" x2="786" y2="282"/>
+    <line x1="684" y1="180" x2="718" y2="180"/>
+    <line x1="854" y1="180" x2="888" y2="180"/>
+    <line x1="714" y1="108" x2="738" y2="132"/>
+    <line x1="834" y1="228" x2="858" y2="252"/>
+    <line x1="834" y1="108" x2="858" y2="132" transform="rotate(90 846 120)"/>
+    <line x1="714" y1="228" x2="738" y2="252"/>
+  </g>
+  <circle cx="786" cy="180" r="78" fill="url(#sun)"/>
+  <ellipse cx="512" cy="820" rx="280" ry="58" fill="#3A2416" opacity="0.22"/>
+  <rect x="220" y="708" width="584" height="148" rx="74" fill="url(#soil)"/>
+  <rect x="268" y="742" width="488" height="22" rx="11" fill="#E2B07A" opacity="0.55"/>
+</svg>
